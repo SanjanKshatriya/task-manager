@@ -1,5 +1,4 @@
-const API_URL = 'http://localhost:5000/api/tasks'
-
+const API_URL = 'https://task-manager-backend-5f0c.onrender.com/api/tasks'
 function getToken() {
   return localStorage.getItem('task-manager-token')
 }
