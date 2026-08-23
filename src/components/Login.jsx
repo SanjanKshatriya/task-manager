@@ -37,7 +37,7 @@ function Login({ onLogin, onShowRegister }) {
 
       const response =
         await fetch(
-          'http://localhost:5000/api/auth/login',
+          'https://task-manager-backend-5f0c.onrender.com/api/auth/login',
           {
             method: 'POST',
 

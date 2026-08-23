@@ -72,7 +72,7 @@ function Register({
 
       const response =
         await fetch(
-          'http://localhost:5000/api/auth/register',
+         'https://task-manager-backend-5f0c.onrender.com/api/auth/register',
           {
             method: 'POST',
 
